@@ -1,0 +1,1 @@
+Reported IPv4, Mac address, and other network information. Started, stopped and killed process. Some kind of error occured during step B3 where the signal was not posted.
